@@ -1,0 +1,40 @@
+{
+  "name": "r3f-vite-starter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "@react-three/drei": "9.75.0",
+    "@react-three/fiber": "8.13.3",
+    "@react-three/postprocessing": "^2.14.13",
+    "@types/three": "0.152.1",
+    "gl-noise": "^1.6.1",
+    "gsap": "^3.13.0",
+    "leva": "^0.9.35",
+    "maath": "^0.7.0",
+    "prop-types": "^15.8.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-responsive": "^10.0.1",
+    "react-router-dom": "^7.7.1",
+    "styled-components": "^6.1.19",
+    "tailwind-scrollbar": "^4.0.2",
+    "three": "0.153.0",
+    "three-custom-shader-material": "^5.3.8"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.27",
+    "@types/react-dom": "^18.0.10",
+    "@vitejs/plugin-react": "^3.1.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "vite": "^4.1.0"
+  }
+}
